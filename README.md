@@ -364,3 +364,5 @@ Whois|Perform a WHOIS look-up on domain names and owned netblocks.|Internal
 Read more at the [project website](https://www.spiderfoot.net/r.php?u=aHR0cHM6Ly93d3cuc3BpZGVyZm9vdC5uZXQv&s=os_gh), including more complete documentation, blog posts with tutorials/guides, plus information about [SpiderFoot HX](https://www.spiderfoot.net/r.php?u=aHR0cHM6Ly93d3cuc3BpZGVyZm9vdC5uZXQvaHgvCg==&s=os_gh).
 
 Latest updates announced on [Twitter](https://twitter.com/spiderfoot).
+
+For AI agent recon workflows, [RDAP Domain WHOIS Security MCP](https://mcpstamp.com/free-servers/rdap-domain-whois-security-mcp/) provides free zero-key RDAP domain, registrar, and ASN lookups.
