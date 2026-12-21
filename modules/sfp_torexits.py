@@ -22,7 +22,7 @@ class sfp_torexits(SpiderFootPlugin):
 
     meta = {
         'name': "TOR Exit Nodes",
-        'summary': "Check if an IP adddress or netblock appears on the Tor Metrics exit node list.",
+        'summary': "Check if an IP address or netblock appears on the Tor Metrics exit node list.",
         'flags': [],
         'useCases': ["Investigate", "Passive"],
         'categories': ["Secondary Networks"],

@@ -323,7 +323,7 @@ class SpiderFootCli(cmd.Cmd):
 
                 out.append(v)
                 lv = len(v)
-                # there is a preceeding space if this is after the
+                # there is a preceding space if this is after the
                 # first column
                 # sdiff = number of spaces between end of word and |
                 if di == 0:
@@ -474,7 +474,7 @@ class SpiderFootCli(cmd.Cmd):
 
         c = self.myparseline(cmd)
 
-        # If no pipes, just disply the output
+        # If no pipes, just display the output
         if len(c[1]) == 0:
             self.dprint(out, plain=True)
             if total:

@@ -1218,7 +1218,7 @@ class SpiderFootDb:
         return True
 
     def configGet(self) -> dict:
-        """Retreive the config from the database
+        """Retrieve the config from the database
 
         Returns:
             dict: config

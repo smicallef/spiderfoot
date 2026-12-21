@@ -49,7 +49,7 @@ def main() -> None:
     }
 
     # 'Global' configuration options
-    # These can be overriden on a per-module basis, and some will
+    # These can be overridden on a per-module basis, and some will
     # be overridden from saved configuration settings stored in the DB.
     sfConfig = {
         '_debug': False,  # Debug
