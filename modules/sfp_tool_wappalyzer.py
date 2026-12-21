@@ -23,7 +23,7 @@ class sfp_tool_wappalyzer(SpiderFootPlugin):
 
     meta = {
         "name": "Tool - Wappalyzer",
-        "summary": "Wappalyzer indentifies technologies on websites.",
+        "summary": "Wappalyzer identifies technologies on websites.",
         "flags": ["tool"],
         "useCases": ["Footprint", "Investigate"],
         "categories": ["Content Analysis"],

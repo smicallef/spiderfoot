@@ -274,7 +274,7 @@ class SpiderFoot:
                 fp.write(data)
 
     def cacheGet(self, label: str, timeoutHrs: int) -> str:
-        """Retreive data from the cache.
+        """Retrieve data from the cache.
 
         Args:
             label (str): Name of the cached data to retrieve

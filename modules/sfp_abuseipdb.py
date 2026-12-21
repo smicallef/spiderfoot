@@ -64,7 +64,7 @@ class sfp_abuseipdb(SpiderFootPlugin):
 
     optdescs = {
         'api_key': "AbuseIPDB.com API key.",
-        'confidenceminimum': "The minimium AbuseIPDB confidence level to require.",
+        'confidenceminimum': "The minimum AbuseIPDB confidence level to require.",
         'checkaffiliates': "Apply checks to affiliates?",
         'limit': 'Maximum number of results to retrieve.',
     }

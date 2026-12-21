@@ -165,7 +165,7 @@ class SpiderFootPlugin():
         self._stopScanning = False
 
     def setup(self, sf, userOpts: dict = {}) -> None:
-        """Will always be overriden by the implementer.
+        """Will always be overridden by the implementer.
 
         Args:
             sf (SpiderFoot): SpiderFoot object
@@ -439,7 +439,7 @@ class SpiderFootPlugin():
         """What events is this module interested in for input. The format is a list
         of event types that are applied to event types that this module wants to
         be notified of, or * if it wants everything.
-        Will usually be overriden by the implementer, unless it is interested
+        Will usually be overridden by the implementer, unless it is interested
         in all events (default behavior).
 
         Returns:
@@ -461,7 +461,7 @@ class SpiderFootPlugin():
 
     def handleEvent(self, sfEvent) -> None:
         """Handle events to this module.
-        Will usually be overriden by the implementer, unless it doesn't handle any events.
+        Will usually be overridden by the implementer, unless it doesn't handle any events.
 
         Args:
             sfEvent (SpiderFootEvent): event
