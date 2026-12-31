@@ -344,6 +344,17 @@ class TestSpiderFootWebUi(unittest.TestCase):
         self.assertIsInstance(save_settings, str)
         self.assertIn("Invalid token", save_settings)
 
+    def test_savesettings_invalid_csrf_token_should_be_escaped(self):
+        """
+        Test savesettings(self, allopts, token, configFile=None) escapes the invalid token
+        """
+        opts = self.default_options
+        opts['__modules__'] = dict()
+        sfwebui = SpiderFootWebUi(self.web_default_options, opts)
+        save_settings = sfwebui.savesettings("{}", "<script>alert(1)</script>", None)
+        self.assertNotIn("<script>alert(1)</script>", save_settings)
+        self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt;", save_settings)
+
     @unittest.skip("todo")
     def test_savesettings(self):
         self.assertEqual('TBD', 'TBD')
